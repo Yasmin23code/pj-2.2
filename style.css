@@ -1,0 +1,151 @@
+/* Body styles: Sets the font family, size, background color, and removes default margins */
+body{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 150%;
+  background-color: #aec3b0; /* Light green background */
+  margin: 0px;
+}
+
+/* Link styles: Sets color for links and hover effect */
+body a{
+color: #1f3520;
+
+}
+
+body a:hover{
+  color: #1b9e54;
+}
+
+main{
+  padding: 20px;
+}
+
+
+/* Navigation list item styles: Makes list items inline blocks with specific width, height, background, and centering */
+li{
+  display: inline-block;
+  width: 27%;
+  text-align: center;
+  height: 100px;
+  background: #1f3520;
+  line-height: 100px;
+  margin: 0;
+}
+
+ul{
+  text-align: center;
+}
+
+/* Heading 1 styles: Centers the text and sets color */
+h1{
+  text-align: center;
+  color: #299256;
+}
+ 
+/* Navigation bar unordered list: Sets background, padding, margin, and overflow */
+nav ul{ 
+  background-color: #1f3520;
+    padding: 0px;
+  margin-bottom: 0px;
+overflow: hidden;
+}
+ 
+/* Navigation bar links: Sets color, removes decoration, and makes them block elements */
+nav a{
+  color: white;
+  text-decoration: none;
+  display: block;
+} 
+
+/* Navigation bar link hover: Changes background on hover */
+nav a:hover{
+  background-color: #124528;
+}
+
+/* Navigation bar list items: Floats them left (overrides general li display) */
+nav li{
+  float: left;  
+}
+
+/* Header images container: Uses flexbox to center and align items */
+.header-images{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  justify-content: space-around;
+
+} 
+
+/* Neighborhood images container: Uses flexbox to arrange images in a row with space around */
+.neighborhood-images{
+  display: flex;
+  row-gap:  10px;
+  height: 100px;
+  width: 100%;
+  padding: 10px ;
+  flex-direction:row;
+  align-items: center;
+  text-align: center;
+  justify-content: space-around;
+
+}
+
+/* Neighborhood header 2: Flexbox for centering image */
+.neighborhood-header2{
+  display: flex;
+  flex-direction: row ;
+  align-items: center;
+  text-align: center;
+  justify-content: space-around;
+}
+
+/* Neighborhood header 3: Flexbox for centering image */
+.neighborhood-header3{
+  display: flex;
+  flex-direction: row ;
+  align-items: center;
+  text-align: center;
+  justify-content: space-around;  
+
+}
+
+
+
+/* Park images container: Uses grid to arrange images in columns */
+.park-images{
+  display: grid;
+  grid-template-columns: repeat(3, 3fr);
+  row-gap: 10px;
+  height: 100px ; 
+  width: 100%;
+  padding: 10px ;
+  align-items: center;
+  text-align: center;
+  justify-content: center; 
+}
+  
+  
+/* Footer styles: Centers text, sets background, color, and padding */
+.footer{
+  text-align: center;
+  background-color: #1f3520;
+  color: white;
+  padding: 10px;
+margin: auto;
+}
+
+/* Footer links: Sets color */
+.footer a{
+  color: rgb(24, 154, 69);
+text-align: center;
+}
+
+/* Footer link hover: Changes color on hover */
+.footer a:hover{
+  color: #2E8B57;
+
+}
+
+  
+
